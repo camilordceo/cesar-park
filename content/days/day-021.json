@@ -1,0 +1,74 @@
+{
+  "day": 21,
+  "block": 2,
+  "phase": "construction",
+  "notes": "Foco: descripción libre de imágenes con apoyo de palabras clave si bloquea.",
+  "morning_session": {
+    "duration_target_min": 20,
+    "structure": [
+      {
+        "type": "vocal_warmup",
+        "ref": "warmup_aaa_30s",
+        "duration_min": 2
+      },
+      {
+        "type": "breathing",
+        "ref": "breath_box_4x4",
+        "duration_min": 2
+      },
+      {
+        "type": "read_paragraph",
+        "text_id": "para_short_d19",
+        "duration_min": 5,
+        "note": "Párrafo de 50 palabras tema neutral"
+      },
+      {
+        "type": "comprehension_q",
+        "count": 2,
+        "duration_min": 4
+      },
+      {
+        "type": "recall_event",
+        "prompt_es": "¿Qué hiciste ayer en la tarde?",
+        "duration_min": 3
+      },
+      {
+        "type": "session_close",
+        "duration_min": 1
+      }
+    ]
+  },
+  "afternoon_session": {
+    "duration_target_min": 20,
+    "structure": [
+      {
+        "type": "vocal_warmup",
+        "ref": "warmup_volume_control",
+        "duration_min": 2
+      },
+      {
+        "type": "describe_image",
+        "count": 4,
+        "duration_min": 7
+      },
+      {
+        "type": "math_simple",
+        "set_id": "math_d16",
+        "subset": "multiplicacion_1_5",
+        "count": 6,
+        "duration_min": 4
+      },
+      {
+        "type": "math_word_problem",
+        "set_id": "math_d16",
+        "subset": "problemas_verbales_simples",
+        "count": 3,
+        "duration_min": 5
+      },
+      {
+        "type": "session_close",
+        "duration_min": 1
+      }
+    ]
+  }
+}

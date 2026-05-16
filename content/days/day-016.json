@@ -1,0 +1,74 @@
+{
+  "day": 16,
+  "block": 2,
+  "phase": "construction",
+  "notes": "Foco: oraciones simples sujeto-verbo-objeto. Lecturas de oraciones con imágenes.",
+  "morning_session": {
+    "duration_target_min": 20,
+    "structure": [
+      {
+        "type": "vocal_warmup",
+        "ref": "warmup_pataka",
+        "duration_min": 2
+      },
+      {
+        "type": "breathing",
+        "ref": "breath_4_6_x5",
+        "duration_min": 1.5
+      },
+      {
+        "type": "read_phrase",
+        "set_id": "simple_phrases_d16",
+        "count": 8,
+        "duration_min": 7
+      },
+      {
+        "type": "complete_phrase",
+        "count": 4,
+        "duration_min": 5,
+        "note": "Sistema muestra inicio de oración, paciente completa"
+      },
+      {
+        "type": "recall_event",
+        "prompt_es": "¿Qué desayunaste hoy?",
+        "duration_min": 3
+      },
+      {
+        "type": "session_close",
+        "duration_min": 1
+      }
+    ]
+  },
+  "afternoon_session": {
+    "duration_target_min": 20,
+    "structure": [
+      {
+        "type": "vocal_warmup",
+        "ref": "warmup_pitch_range",
+        "duration_min": 2
+      },
+      {
+        "type": "describe_image",
+        "count": 4,
+        "duration_min": 7,
+        "note": "Imagen + palabras clave de apoyo si bloquea"
+      },
+      {
+        "type": "write_word",
+        "count": 5,
+        "duration_min": 3
+      },
+      {
+        "type": "math_simple",
+        "set_id": "math_d16",
+        "subset": "sumas_restas_100",
+        "count": 6,
+        "duration_min": 5
+      },
+      {
+        "type": "session_close",
+        "duration_min": 1
+      }
+    ]
+  }
+}

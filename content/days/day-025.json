@@ -1,0 +1,76 @@
+{
+  "day": 25,
+  "block": 2,
+  "phase": "construction",
+  "notes": "Foco: descripción libre de imágenes con apoyo de palabras clave si bloquea.",
+  "morning_session": {
+    "duration_target_min": 20,
+    "structure": [
+      {
+        "type": "vocal_warmup",
+        "ref": "warmup_pataka",
+        "duration_min": 2
+      },
+      {
+        "type": "breathing",
+        "ref": "breath_4_6_x5",
+        "duration_min": 1.5
+      },
+      {
+        "type": "read_phrase",
+        "set_id": "petroleum_intro_d23",
+        "count": 6,
+        "duration_min": 6
+      },
+      {
+        "type": "describe_image",
+        "count": 3,
+        "duration_min": 5,
+        "note": "Imágenes de mundo petrolero"
+      },
+      {
+        "type": "recall_event",
+        "prompt_es": "Cuéntame de algo que hayas visto hoy.",
+        "duration_min": 3
+      },
+      {
+        "type": "session_close",
+        "duration_min": 1
+      }
+    ]
+  },
+  "afternoon_session": {
+    "duration_target_min": 20,
+    "structure": [
+      {
+        "type": "vocal_warmup",
+        "ref": "warmup_pitch_range",
+        "duration_min": 2
+      },
+      {
+        "type": "complete_phrase",
+        "count": 4,
+        "duration_min": 5,
+        "note": "Frases con tema petróleo: 'El pozo produce ___'"
+      },
+      {
+        "type": "math_simple",
+        "set_id": "math_d16",
+        "subset": "sumas_restas_100",
+        "count": 5,
+        "duration_min": 4
+      },
+      {
+        "type": "math_word_problem",
+        "set_id": "math_d16",
+        "subset": "problemas_verbales_simples",
+        "count": 3,
+        "duration_min": 5
+      },
+      {
+        "type": "session_close",
+        "duration_min": 1
+      }
+    ]
+  }
+}

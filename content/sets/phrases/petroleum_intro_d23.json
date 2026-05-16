@@ -1,0 +1,23 @@
+{
+  "set_id": "petroleum_intro_d23",
+  "category": "petroleum_soft",
+  "difficulty": 2,
+  "description": "Oraciones simples con vocabulario técnico ligero relacionado al mundo del petróleo. Día 23-30.",
+  "items": [
+    { "phrase": "El motor necesita aceite.", "topic": "petroleo", "image_search": "engine oil maintenance" },
+    { "phrase": "El pozo produce gas natural.", "topic": "petroleo", "image_search": "natural gas well" },
+    { "phrase": "El barril contiene petróleo.", "topic": "petroleo", "image_search": "oil barrel" },
+    { "phrase": "La refinería procesa el crudo.", "topic": "petroleo", "image_search": "oil refinery" },
+    { "phrase": "El ingeniero revisa el equipo.", "topic": "petroleo", "image_search": "engineer checking equipment" },
+    { "phrase": "El tubo lleva agua o gas.", "topic": "petroleo", "image_search": "industrial pipe" },
+    { "phrase": "La bomba mueve el líquido.", "topic": "petroleo", "image_search": "industrial pump" },
+    { "phrase": "El campo petrolero es grande.", "topic": "petroleo", "image_search": "oil field aerial" },
+    { "phrase": "El gas viaja por el tubo.", "topic": "petroleo", "image_search": "gas pipeline" },
+    { "phrase": "El precio del barril cambia hoy.", "topic": "petroleo", "image_search": "oil price chart" },
+    { "phrase": "La presión del pozo es alta.", "topic": "petroleo", "image_search": "pressure gauge industrial" },
+    { "phrase": "El operario usa casco amarillo.", "topic": "petroleo", "image_search": "worker yellow helmet oil" },
+    { "phrase": "La torre de perforación es alta.", "topic": "petroleo", "image_search": "drilling rig" },
+    { "phrase": "El crudo se mide en barriles.", "topic": "petroleo", "image_search": "oil barrels measurement" },
+    { "phrase": "El yacimiento tiene mucho gas.", "topic": "petroleo", "image_search": "gas reservoir field" }
+  ]
+}

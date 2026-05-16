@@ -1,0 +1,23 @@
+{
+  "set_id": "simple_phrases_d16",
+  "category": "simple_phrases",
+  "difficulty": 2,
+  "description": "Oraciones simples sujeto-verbo-objeto. Día 16-22.",
+  "items": [
+    { "phrase": "El gato come pescado.", "topic": "neutral", "image_search": "cat eating fish" },
+    { "phrase": "El sol sale por la mañana.", "topic": "neutral", "image_search": "sunrise morning" },
+    { "phrase": "Mi camisa es azul y nueva.", "topic": "neutral", "image_search": "new blue shirt" },
+    { "phrase": "La niña juega en el parque.", "topic": "neutral", "image_search": "girl playing park" },
+    { "phrase": "El agua del río está fría.", "topic": "neutral", "image_search": "cold river water" },
+    { "phrase": "Hoy comimos arroz con pollo.", "topic": "neutral", "image_search": "rice with chicken plate" },
+    { "phrase": "El perro corre detrás del balón.", "topic": "neutral", "image_search": "dog chasing ball" },
+    { "phrase": "Mi mamá prepara café cada mañana.", "topic": "neutral", "image_search": "woman making coffee morning" },
+    { "phrase": "El libro está encima de la mesa.", "topic": "neutral", "image_search": "book on table" },
+    { "phrase": "Las nubes tapan el sol hoy.", "topic": "neutral", "image_search": "cloudy sky" },
+    { "phrase": "El reloj marca las nueve en punto.", "topic": "neutral", "image_search": "clock nine oclock" },
+    { "phrase": "Camino por el parque cada tarde.", "topic": "neutral", "image_search": "person walking park afternoon" },
+    { "phrase": "Vamos a misa los domingos.", "topic": "fe", "image_search": "church catholic interior" },
+    { "phrase": "El padre saluda a la gente.", "topic": "fe", "image_search": "priest greeting" },
+    { "phrase": "Mi familia vive en Medellín.", "topic": "neutral", "image_search": "Medellin city skyline" }
+  ]
+}

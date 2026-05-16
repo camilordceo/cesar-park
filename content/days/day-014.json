@@ -1,0 +1,76 @@
+{
+  "day": 14,
+  "block": 1,
+  "phase": "reactivation",
+  "notes": "Foco: combinaciones de dos palabras + matemática hasta 50. Quick win esperado: nombrar imagen rápido sin pensarlo.",
+  "morning_session": {
+    "duration_target_min": 15,
+    "structure": [
+      {
+        "type": "vocal_warmup",
+        "ref": "warmup_pitch_range",
+        "duration_min": 2
+      },
+      {
+        "type": "breathing",
+        "ref": "breath_4_6_x5",
+        "duration_min": 1.5
+      },
+      {
+        "type": "read_phrase",
+        "set_id": "two_word_combos_d13",
+        "count": 8,
+        "duration_min": 6
+      },
+      {
+        "type": "name_image",
+        "set_id": "nature_d10",
+        "count": 4,
+        "duration_min": 2
+      },
+      {
+        "type": "recall_event",
+        "prompt_es": "¿Cuál fue la palabra que más te gustó esta semana?",
+        "duration_min": 2
+      },
+      {
+        "type": "session_close",
+        "duration_min": 1
+      }
+    ]
+  },
+  "afternoon_session": {
+    "duration_target_min": 15,
+    "structure": [
+      {
+        "type": "vocal_warmup",
+        "ref": "warmup_vocals_basic",
+        "duration_min": 2
+      },
+      {
+        "type": "read_phrase",
+        "set_id": "two_word_combos_d13",
+        "count": 8,
+        "duration_min": 5
+      },
+      {
+        "type": "write_word",
+        "set_id": "two_word_combos_d13",
+        "count": 5,
+        "duration_min": 4,
+        "note": "escribir solo segunda palabra"
+      },
+      {
+        "type": "math_simple",
+        "set_id": "math_basics_d1",
+        "subset": "sumas_hasta_50_restas_hasta_20",
+        "count": 5,
+        "duration_min": 3
+      },
+      {
+        "type": "session_close",
+        "duration_min": 1
+      }
+    ]
+  }
+}

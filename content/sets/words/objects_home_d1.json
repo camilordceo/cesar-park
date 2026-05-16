@@ -1,0 +1,28 @@
+{
+  "set_id": "objects_home_d1",
+  "category": "objects_home",
+  "difficulty": 1,
+  "description": "Objetos básicos de la casa, muy comunes. Día 1.",
+  "items": [
+    { "word": "MESA", "syllables": "ME-SA", "emoji": "🪑", "image_search": "wooden table simple", "personal_image_url": null },
+    { "word": "SILLA", "syllables": "SI-LLA", "emoji": "🪑", "image_search": "simple wooden chair", "personal_image_url": null },
+    { "word": "VASO", "syllables": "VA-SO", "emoji": "🥛", "image_search": "drinking glass water", "personal_image_url": null },
+    { "word": "PLATO", "syllables": "PLA-TO", "emoji": "🍽️", "image_search": "white dinner plate", "personal_image_url": null },
+    { "word": "PAN", "syllables": "PAN", "emoji": "🍞", "image_search": "loaf of bread", "personal_image_url": null },
+    { "word": "AGUA", "syllables": "A-GUA", "emoji": "💧", "image_search": "glass of water", "personal_image_url": null },
+    { "word": "TAZA", "syllables": "TA-ZA", "emoji": "☕", "image_search": "coffee cup", "personal_image_url": null },
+    { "word": "CAMA", "syllables": "CA-MA", "emoji": "🛏️", "image_search": "made bed bedroom", "personal_image_url": null },
+    { "word": "PUERTA", "syllables": "PUER-TA", "emoji": "🚪", "image_search": "wooden door home", "personal_image_url": null },
+    { "word": "LIBRO", "syllables": "LI-BRO", "emoji": "📕", "image_search": "single book hardcover", "personal_image_url": null },
+    { "word": "RELOJ", "syllables": "RE-LOJ", "emoji": "⏰", "image_search": "wall clock", "personal_image_url": null },
+    { "word": "TELÉFONO", "syllables": "TE-LÉ-FO-NO", "emoji": "📱", "image_search": "smartphone simple", "personal_image_url": null },
+    { "word": "VENTANA", "syllables": "VEN-TA-NA", "emoji": "🪟", "image_search": "house window light", "personal_image_url": null },
+    { "word": "LÁMPARA", "syllables": "LÁM-PA-RA", "emoji": "💡", "image_search": "table lamp lit", "personal_image_url": null },
+    { "word": "TOALLA", "syllables": "TOA-LLA", "emoji": "🧺", "image_search": "folded towel", "personal_image_url": null },
+    { "word": "JABÓN", "syllables": "JA-BÓN", "emoji": "🧼", "image_search": "bar of soap", "personal_image_url": null },
+    { "word": "ESPEJO", "syllables": "ES-PE-JO", "emoji": "🪞", "image_search": "round mirror", "personal_image_url": null },
+    { "word": "CAFÉ", "syllables": "CA-FÉ", "emoji": "☕", "image_search": "cup of coffee", "personal_image_url": null },
+    { "word": "JUGO", "syllables": "JU-GO", "emoji": "🧃", "image_search": "glass of orange juice", "personal_image_url": null },
+    { "word": "SOPA", "syllables": "SO-PA", "emoji": "🍲", "image_search": "bowl of soup", "personal_image_url": null }
+  ]
+}

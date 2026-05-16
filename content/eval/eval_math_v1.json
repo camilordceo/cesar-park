@@ -1,0 +1,33 @@
+{
+  "ref": "eval_math_v1",
+  "description": "Test estándar de cálculo cronometrado. Mismas 25 preguntas durante las 13 semanas. Mide aciertos /25 y tiempo total.",
+  "version": 1,
+  "instructions_audio_es": "Vamos a hacer veinticinco operaciones matemáticas. Tómese su tiempo. Si no sabe alguna, pasa a la siguiente.",
+  "items": [
+    { "section": "sumas", "q": "7 + 8", "a": 15 },
+    { "section": "sumas", "q": "12 + 9", "a": 21 },
+    { "section": "sumas", "q": "25 + 14", "a": 39 },
+    { "section": "sumas", "q": "30 + 17", "a": 47 },
+    { "section": "sumas", "q": "45 + 26", "a": 71 },
+    { "section": "sumas", "q": "53 + 38", "a": 91 },
+    { "section": "sumas", "q": "67 + 24", "a": 91 },
+    { "section": "sumas", "q": "76 + 19", "a": 95 },
+    { "section": "sumas", "q": "84 + 17", "a": 101 },
+    { "section": "sumas", "q": "92 + 38", "a": 130 },
+    { "section": "restas", "q": "20 - 7", "a": 13 },
+    { "section": "restas", "q": "35 - 12", "a": 23 },
+    { "section": "restas", "q": "50 - 18", "a": 32 },
+    { "section": "restas", "q": "73 - 25", "a": 48 },
+    { "section": "restas", "q": "84 - 36", "a": 48 },
+    { "section": "restas", "q": "100 - 47", "a": 53 },
+    { "section": "restas", "q": "120 - 55", "a": 65 },
+    { "section": "restas", "q": "150 - 73", "a": 77 },
+    { "section": "restas", "q": "200 - 88", "a": 112 },
+    { "section": "restas", "q": "250 - 125", "a": 125 },
+    { "section": "problemas", "q": "Si tienes 30 manzanas y regalas 12, ¿cuántas te quedan?", "a": 18 },
+    { "section": "problemas", "q": "Un pozo produce 200 barriles al día. ¿Cuántos en 5 días?", "a": 1000 },
+    { "section": "problemas", "q": "Compras 4 cajas con 12 huevos cada una. ¿Cuántos huevos tienes?", "a": 48 },
+    { "section": "problemas", "q": "Pagaste 75 mil pesos por algo que cuesta 50 mil. ¿Cuánto vuelto te dan?", "a": 25000 },
+    { "section": "problemas", "q": "Si 10 personas pagan 25 mil cada una, ¿cuánto se recauda?", "a": 250000 }
+  ]
+}

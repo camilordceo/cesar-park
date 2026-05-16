@@ -1,0 +1,16 @@
+{
+  "ref": "eval_paragraph_v1",
+  "description": "Párrafo estándar de 100 palabras para lectura cronometrada. Mismo párrafo durante las 13 semanas. Tema neutral pero cercano al paciente (mar, viaje, calma).",
+  "version": 1,
+  "language": "es-CO",
+  "word_count_target": 100,
+  "text": "El mar de la mañana estaba tranquilo y el cielo se veía azul claro. Un grupo de pescadores salía del muelle con sus botes pequeños, listos para trabajar. La brisa soplaba suave y traía olor a sal. En la playa, un perro corría detrás de las olas y un niño construía un castillo de arena. El sol empezaba a calentar la orilla y los turistas caminaban despacio. Más allá, una montaña verde se levantaba como un guardián de la costa. Era un día simple y bueno. Todo estaba en su lugar.",
+  "scoring": {
+    "wpm_target_baseline": null,
+    "wpm_target_30d": "+20%",
+    "wpm_target_90d": "+50%",
+    "max_acceptable_errors": 5,
+    "max_acceptable_long_pauses": 8
+  },
+  "instructions_audio_es": "Vamos a leer un párrafo en voz alta, con calma. Puede tomarse el tiempo que necesite. Al final lo evaluamos juntos."
+}

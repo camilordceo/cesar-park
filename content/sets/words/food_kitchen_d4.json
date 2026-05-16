@@ -1,0 +1,28 @@
+{
+  "set_id": "food_kitchen_d4",
+  "category": "food_kitchen",
+  "difficulty": 1,
+  "description": "Comida y cocina. Día 4-6.",
+  "items": [
+    { "word": "ARROZ", "syllables": "A-RROZ", "emoji": "🍚", "image_search": "white rice bowl" },
+    { "word": "POLLO", "syllables": "PO-LLO", "emoji": "🍗", "image_search": "chicken cooked" },
+    { "word": "CARNE", "syllables": "CAR-NE", "emoji": "🥩", "image_search": "raw beef steak" },
+    { "word": "PESCADO", "syllables": "PES-CA-DO", "emoji": "🐟", "image_search": "cooked fish plate" },
+    { "word": "HUEVO", "syllables": "HUE-VO", "emoji": "🥚", "image_search": "white egg" },
+    { "word": "LECHE", "syllables": "LE-CHE", "emoji": "🥛", "image_search": "glass of milk" },
+    { "word": "QUESO", "syllables": "QUE-SO", "emoji": "🧀", "image_search": "cheese block" },
+    { "word": "MANZANA", "syllables": "MAN-ZA-NA", "emoji": "🍎", "image_search": "red apple" },
+    { "word": "BANANO", "syllables": "BA-NA-NO", "emoji": "🍌", "image_search": "yellow banana" },
+    { "word": "NARANJA", "syllables": "NA-RAN-JA", "emoji": "🍊", "image_search": "orange fruit" },
+    { "word": "TOMATE", "syllables": "TO-MA-TE", "emoji": "🍅", "image_search": "red tomato" },
+    { "word": "PAPA", "syllables": "PA-PA", "emoji": "🥔", "image_search": "potato vegetable" },
+    { "word": "CEBOLLA", "syllables": "CE-BO-LLA", "emoji": "🧅", "image_search": "white onion" },
+    { "word": "AZÚCAR", "syllables": "A-ZÚ-CAR", "emoji": "🧂", "image_search": "sugar bowl" },
+    { "word": "SAL", "syllables": "SAL", "emoji": "🧂", "image_search": "salt shaker" },
+    { "word": "ACEITE", "syllables": "A-CEI-TE", "emoji": "🫒", "image_search": "olive oil bottle" },
+    { "word": "CUCHARA", "syllables": "CU-CHA-RA", "emoji": "🥄", "image_search": "metal spoon" },
+    { "word": "TENEDOR", "syllables": "TE-NE-DOR", "emoji": "🍴", "image_search": "metal fork" },
+    { "word": "CUCHILLO", "syllables": "CU-CHI-LLO", "emoji": "🔪", "image_search": "kitchen knife" },
+    { "word": "OLLA", "syllables": "O-LLA", "emoji": "🍲", "image_search": "cooking pot" }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "set_id": "two_word_combos_d13",
+  "category": "two_word",
+  "difficulty": 2,
+  "description": "Combinaciones de dos palabras. Día 13-15. Sustantivo + adjetivo o sustantivo + sustantivo.",
+  "items": [
+    { "phrase": "GATO PELUDO", "words": ["GATO", "PELUDO"], "emoji": "🐈", "image_search": "fluffy cat" },
+    { "phrase": "CASA GRANDE", "words": ["CASA", "GRANDE"], "emoji": "🏠", "image_search": "large house" },
+    { "phrase": "AGUA FRÍA", "words": ["AGUA", "FRÍA"], "emoji": "🧊", "image_search": "cold water glass" },
+    { "phrase": "PERRO NEGRO", "words": ["PERRO", "NEGRO"], "emoji": "🐕", "image_search": "black dog" },
+    { "phrase": "MESA REDONDA", "words": ["MESA", "REDONDA"], "emoji": "🟫", "image_search": "round table" },
+    { "phrase": "CAFÉ CALIENTE", "words": ["CAFÉ", "CALIENTE"], "emoji": "☕", "image_search": "hot coffee steaming" },
+    { "phrase": "FLOR ROJA", "words": ["FLOR", "ROJA"], "emoji": "🌹", "image_search": "red rose" },
+    { "phrase": "PAN FRESCO", "words": ["PAN", "FRESCO"], "emoji": "🍞", "image_search": "fresh bread" },
+    { "phrase": "SOL BRILLANTE", "words": ["SOL", "BRILLANTE"], "emoji": "🌞", "image_search": "bright sun rays" },
+    { "phrase": "LIBRO VIEJO", "words": ["LIBRO", "VIEJO"], "emoji": "📚", "image_search": "old vintage book" },
+    { "phrase": "ZAPATO NUEVO", "words": ["ZAPATO", "NUEVO"], "emoji": "👞", "image_search": "new shoe" },
+    { "phrase": "CIELO AZUL", "words": ["CIELO", "AZUL"], "emoji": "☁️", "image_search": "blue sky" },
+    { "phrase": "MANZANA VERDE", "words": ["MANZANA", "VERDE"], "emoji": "🍏", "image_search": "green apple" },
+    { "phrase": "SOPA CALIENTE", "words": ["SOPA", "CALIENTE"], "emoji": "🍲", "image_search": "hot soup steaming" },
+    { "phrase": "PUERTA ABIERTA", "words": ["PUERTA", "ABIERTA"], "emoji": "🚪", "image_search": "open door" }
+  ]
+}

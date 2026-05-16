@@ -1,0 +1,83 @@
+{
+  "set_id": "vocal_warmups",
+  "description": "Ejercicios de calentamiento vocal y respiración. Sin trabalenguas (paciente los rechaza). Todos miden audio del paciente y dan feedback.",
+  "warmups": [
+    {
+      "ref": "warmup_aaa_30s",
+      "instruction_text": "Vamos a hacer 'aaaa' lo más largo que pueda, una sola respiración.",
+      "instruction_audio_text_es": "Vamos a hacer 'aaaa' lo más largo que pueda, con una sola respiración. Cuando esté listo, presione el botón.",
+      "duration_target_seconds": 15,
+      "measurement": "duration_held",
+      "metric_name": "vocal_hold_seconds",
+      "encouragement_short": "Bien sostenido. Cada vez aguanta más.",
+      "encouragement_short_audio_text_es": "Muy bien. Cada vez aguanta más."
+    },
+    {
+      "ref": "warmup_vocals_basic",
+      "instruction_text": "Vamos a decir las vocales lentamente: aaa, eee, iii, ooo, uuu.",
+      "instruction_audio_text_es": "Vamos a decir las vocales lentamente. Aaa, eee, iii, ooo, uuu. Hágalo despacio.",
+      "duration_target_seconds": 20,
+      "measurement": "completion_clarity",
+      "expected_phonemes": ["aa", "ee", "ii", "oo", "uu"],
+      "encouragement_short": "Excelente, así mismo.",
+      "encouragement_short_audio_text_es": "Excelente, así mismo."
+    },
+    {
+      "ref": "warmup_pataka",
+      "instruction_text": "Repita: pa-ta-ka, pa-ta-ka, pa-ta-ka.",
+      "instruction_audio_text_es": "Vamos a hacer un ejercicio de articulación. Repita conmigo, despacio: pa-ta-ka, pa-ta-ka, pa-ta-ka.",
+      "duration_target_seconds": 15,
+      "measurement": "syllable_count_clarity",
+      "expected_phonemes": ["pa", "ta", "ka"],
+      "encouragement_short": "Bien marcado, los músculos de la voz están trabajando.",
+      "encouragement_short_audio_text_es": "Bien marcado, los músculos de la voz están trabajando."
+    },
+    {
+      "ref": "warmup_pitch_range",
+      "instruction_text": "Diga 'aaaa' subiendo y bajando el tono, como una ola.",
+      "instruction_audio_text_es": "Vamos a hacer una ola con la voz. Diga 'aaaa' subiendo el tono y luego bajando.",
+      "duration_target_seconds": 15,
+      "measurement": "pitch_range",
+      "metric_name": "pitch_range_hz",
+      "encouragement_short": "Buena variación de tono.",
+      "encouragement_short_audio_text_es": "Buena variación, la voz se está soltando."
+    },
+    {
+      "ref": "warmup_volume_control",
+      "instruction_text": "Diga 'hola' tres veces: suave, normal, fuerte.",
+      "instruction_audio_text_es": "Vamos a controlar el volumen. Diga 'hola' tres veces. Primero suave, después normal, después fuerte.",
+      "duration_target_seconds": 12,
+      "measurement": "volume_modulation",
+      "encouragement_short": "Excelente control.",
+      "encouragement_short_audio_text_es": "Excelente control de volumen."
+    }
+  ],
+  "breathing": [
+    {
+      "ref": "breath_4_6_x5",
+      "instruction_text": "Vamos a respirar. Inhale 4 segundos, exhale 6 segundos. Cinco veces.",
+      "instruction_audio_text_es": "Vamos a respirar profundo. Voy a contar. Inhala cuatro tiempos. Exhala seis tiempos. Hagámoslo cinco veces.",
+      "cycles": 5,
+      "inhale_seconds": 4,
+      "exhale_seconds": 6,
+      "ui_animation": "expanding_circle",
+      "measurement": "completion",
+      "encouragement_short": "Respiración tranquila. Bien.",
+      "encouragement_short_audio_text_es": "Respiración tranquila. Muy bien."
+    },
+    {
+      "ref": "breath_box_4x4",
+      "instruction_text": "Respiración cuadrada. Inhale 4, mantenga 4, exhale 4, mantenga 4. Cuatro veces.",
+      "instruction_audio_text_es": "Vamos a hacer respiración cuadrada. Inhala cuatro tiempos. Mantén cuatro. Exhala cuatro. Mantén cuatro. Cuatro veces.",
+      "cycles": 4,
+      "inhale_seconds": 4,
+      "hold_in_seconds": 4,
+      "exhale_seconds": 4,
+      "hold_out_seconds": 4,
+      "ui_animation": "expanding_square",
+      "measurement": "completion",
+      "encouragement_short": "El cerebro se está oxigenando.",
+      "encouragement_short_audio_text_es": "El cerebro se está oxigenando bien."
+    }
+  ]
+}

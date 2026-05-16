@@ -1,0 +1,28 @@
+{
+  "set_id": "body_human_d7",
+  "category": "body",
+  "difficulty": 1,
+  "description": "Partes del cuerpo. Día 7-9.",
+  "items": [
+    { "word": "MANO", "syllables": "MA-NO", "emoji": "✋", "image_search": "human hand" },
+    { "word": "PIE", "syllables": "PIE", "emoji": "🦶", "image_search": "human foot" },
+    { "word": "CABEZA", "syllables": "CA-BE-ZA", "emoji": "👤", "image_search": "human head silhouette" },
+    { "word": "OJO", "syllables": "O-JO", "emoji": "👁️", "image_search": "human eye" },
+    { "word": "BOCA", "syllables": "BO-CA", "emoji": "👄", "image_search": "human mouth" },
+    { "word": "NARIZ", "syllables": "NA-RIZ", "emoji": "👃", "image_search": "human nose" },
+    { "word": "OREJA", "syllables": "O-RE-JA", "emoji": "👂", "image_search": "human ear" },
+    { "word": "BRAZO", "syllables": "BRA-ZO", "emoji": "💪", "image_search": "human arm" },
+    { "word": "PIERNA", "syllables": "PIER-NA", "emoji": "🦵", "image_search": "human leg" },
+    { "word": "DEDO", "syllables": "DE-DO", "emoji": "👆", "image_search": "human finger pointing" },
+    { "word": "CARA", "syllables": "CA-RA", "emoji": "🙂", "image_search": "human face" },
+    { "word": "PELO", "syllables": "PE-LO", "emoji": "💇", "image_search": "human hair" },
+    { "word": "DIENTE", "syllables": "DIEN-TE", "emoji": "🦷", "image_search": "tooth" },
+    { "word": "LENGUA", "syllables": "LEN-GUA", "emoji": "👅", "image_search": "human tongue" },
+    { "word": "RODILLA", "syllables": "RO-DI-LLA", "emoji": "🦵", "image_search": "human knee" },
+    { "word": "CODO", "syllables": "CO-DO", "emoji": "💪", "image_search": "human elbow" },
+    { "word": "HOMBRO", "syllables": "HOM-BRO", "emoji": "💪", "image_search": "human shoulder" },
+    { "word": "ESPALDA", "syllables": "ES-PAL-DA", "emoji": "🧍", "image_search": "human back" },
+    { "word": "PECHO", "syllables": "PE-CHO", "emoji": "🫁", "image_search": "human chest" },
+    { "word": "CORAZÓN", "syllables": "CO-RA-ZÓN", "emoji": "❤️", "image_search": "anatomical heart" }
+  ]
+}

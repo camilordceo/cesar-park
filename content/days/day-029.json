@@ -1,0 +1,83 @@
+{
+  "day": 29,
+  "block": 2,
+  "phase": "construction",
+  "notes": "Foco: introducción a vocabulario petrolero suave. Conexión con su mundo profesional.",
+  "morning_session": {
+    "duration_target_min": 20,
+    "structure": [
+      {
+        "type": "vocal_warmup",
+        "ref": "warmup_aaa_30s",
+        "duration_min": 2
+      },
+      {
+        "type": "eval_test",
+        "subtest": "reading_paragraph",
+        "ref": "eval_paragraph_v1",
+        "duration_min": 4
+      },
+      {
+        "type": "eval_test",
+        "subtest": "fluency_animals",
+        "duration_min": 1.5
+      },
+      {
+        "type": "eval_test",
+        "subtest": "fluency_fruits",
+        "duration_min": 1.5
+      },
+      {
+        "type": "eval_test",
+        "subtest": "fluency_letter_p",
+        "duration_min": 1.5
+      },
+      {
+        "type": "eval_test",
+        "subtest": "memory_immediate",
+        "ref": "eval_memory_v1",
+        "duration_min": 4
+      },
+      {
+        "type": "eval_test",
+        "subtest": "math_test",
+        "ref": "eval_math_v1",
+        "duration_min": 4
+      },
+      {
+        "type": "session_close",
+        "duration_min": 1
+      }
+    ]
+  },
+  "afternoon_session": {
+    "duration_target_min": 10,
+    "structure": [
+      {
+        "type": "eval_test",
+        "subtest": "memory_delayed",
+        "note": "10 palabras de la mañana",
+        "duration_min": 3
+      },
+      {
+        "type": "eval_test",
+        "subtest": "narrative_2min",
+        "prompt_es": "Cuéntame algo que te haya gustado esta semana.",
+        "duration_min": 3
+      },
+      {
+        "type": "self_rating",
+        "prompt_es": "Del 1 al 10, ¿cómo te has sentido esta semana?",
+        "duration_min": 1
+      },
+      {
+        "type": "eval_summary",
+        "duration_min": 2
+      },
+      {
+        "type": "session_close",
+        "duration_min": 1
+      }
+    ]
+  }
+}

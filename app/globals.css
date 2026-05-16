@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html, body {
+  background: #FAFAF7;
+  color: #0E1116;
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-size: 22px;
+  line-height: 1.5;
+}
+
+/* Botón gigante para paciente — mínimo 80px de alto, alto contraste */
+.btn-big {
+  @apply inline-flex items-center justify-center w-full min-h-[88px] px-8 rounded-2xl bg-primary text-white text-prompt font-semibold shadow-big active:scale-[0.99] transition;
+}
+
+.btn-big-secondary {
+  @apply inline-flex items-center justify-center w-full min-h-[72px] px-8 rounded-2xl bg-soft text-ink text-prompt font-medium shadow-big active:scale-[0.99] transition;
+}
+
+.btn-record {
+  @apply inline-flex items-center justify-center w-44 h-44 rounded-full bg-primary text-white text-2xl font-semibold shadow-big active:scale-[0.99] transition;
+}
+
+.btn-record.recording {
+  @apply bg-red-600 animate-pulse;
+}
+
+.card {
+  @apply bg-white rounded-2xl p-6 shadow-big;
+}
+
+.input-big {
+  @apply w-full text-prompt p-5 rounded-2xl border-2 border-soft focus:border-primary focus:outline-none;
+}

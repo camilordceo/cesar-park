@@ -1,0 +1,77 @@
+{
+  "day": 6,
+  "block": 1,
+  "phase": "reactivation",
+  "notes": "Foco: ampliar vocabulario, introducir números 1-20. Mantener éxito alto.",
+  "morning_session": {
+    "duration_target_min": 15,
+    "structure": [
+      {
+        "type": "vocal_warmup",
+        "ref": "warmup_aaa_30s",
+        "duration_min": 1.5
+      },
+      {
+        "type": "breathing",
+        "ref": "breath_4_6_x5",
+        "duration_min": 1.5
+      },
+      {
+        "type": "read_word",
+        "set_id": "food_kitchen_d4",
+        "count": 10,
+        "duration_min": 7
+      },
+      {
+        "type": "name_image",
+        "set_id": "objects_home_d1",
+        "count": 4,
+        "duration_min": 2,
+        "note": "repaso semana 1"
+      },
+      {
+        "type": "recall_event",
+        "prompt_es": "¿Qué hiciste ayer en la mañana?",
+        "duration_min": 2
+      },
+      {
+        "type": "session_close",
+        "encouragement_es": "Hoy fueron palabras de cocina, mañana seguimos.",
+        "duration_min": 1
+      }
+    ]
+  },
+  "afternoon_session": {
+    "duration_target_min": 15,
+    "structure": [
+      {
+        "type": "vocal_warmup",
+        "ref": "warmup_pataka",
+        "duration_min": 2
+      },
+      {
+        "type": "name_image",
+        "set_id": "food_kitchen_d4",
+        "count": 8,
+        "duration_min": 5
+      },
+      {
+        "type": "write_word",
+        "set_id": "food_kitchen_d4",
+        "count": 5,
+        "duration_min": 4
+      },
+      {
+        "type": "math_simple",
+        "set_id": "math_basics_d1",
+        "subset": "sumas_hasta_10",
+        "count": 5,
+        "duration_min": 3
+      },
+      {
+        "type": "session_close",
+        "duration_min": 1
+      }
+    ]
+  }
+}

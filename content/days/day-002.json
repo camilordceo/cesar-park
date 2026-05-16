@@ -1,0 +1,71 @@
+{
+  "day": 2,
+  "block": 1,
+  "phase": "reactivation",
+  "notes": "Foco: pronunciar palabras simples solas. Cantidad sobre dificultad.",
+  "morning_session": {
+    "duration_target_min": 15,
+    "structure": [
+      {
+        "type": "vocal_warmup",
+        "ref": "warmup_aaa_30s",
+        "duration_min": 1.5
+      },
+      {
+        "type": "breathing",
+        "ref": "breath_4_6_x5",
+        "duration_min": 1.5
+      },
+      {
+        "type": "read_word",
+        "set_id": "objects_home_d1",
+        "count": 10,
+        "duration_min": 8
+      },
+      {
+        "type": "recall_event",
+        "prompt_es": "¿Qué desayunaste hoy?",
+        "duration_min": 2
+      },
+      {
+        "type": "session_close",
+        "encouragement_es": "Lograste la sesión. Mañana seguimos.",
+        "duration_min": 1
+      }
+    ]
+  },
+  "afternoon_session": {
+    "duration_target_min": 15,
+    "structure": [
+      {
+        "type": "vocal_warmup",
+        "ref": "warmup_vocals_basic",
+        "duration_min": 2
+      },
+      {
+        "type": "name_image",
+        "set_id": "objects_home_d1",
+        "count": 8,
+        "duration_min": 5
+      },
+      {
+        "type": "write_word",
+        "set_id": "objects_home_d1",
+        "count": 5,
+        "duration_min": 4
+      },
+      {
+        "type": "math_simple",
+        "set_id": "math_basics_d1",
+        "subset": "sumas_hasta_10",
+        "count": 5,
+        "duration_min": 3
+      },
+      {
+        "type": "session_close",
+        "encouragement_es": "Otro día completo. Buen trabajo.",
+        "duration_min": 1
+      }
+    ]
+  }
+}

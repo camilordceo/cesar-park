@@ -1,0 +1,30 @@
+{
+  "ref": "eval_memory_v1",
+  "description": "10 palabras estándar para test de memoria. Mismas 10 palabras durante las 13 semanas. Recall inmediato + recall diferido a 10 minutos.",
+  "version": 1,
+  "instructions_audio_es": "Voy a decir diez palabras, una por una, despacio. Trate de recordarlas. Cuando termine, dígame las que recuerde, en cualquier orden.",
+  "words": [
+    "MESA",
+    "PÁJARO",
+    "VENTANA",
+    "RELOJ",
+    "MANZANA",
+    "RÍO",
+    "ZAPATO",
+    "LIBRO",
+    "PLAYA",
+    "CABALLO"
+  ],
+  "delivery": {
+    "interval_seconds_between_words": 2,
+    "tts_voice": "es-CO-female-natural"
+  },
+  "scoring": {
+    "immediate_target_baseline": null,
+    "immediate_target_30d": 5,
+    "immediate_target_90d": 7,
+    "delayed_target_baseline": null,
+    "delayed_target_30d": 4,
+    "delayed_target_90d": 6
+  }
+}

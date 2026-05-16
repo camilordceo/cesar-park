@@ -1,0 +1,28 @@
+{
+  "set_id": "nature_d10",
+  "category": "nature",
+  "difficulty": 1,
+  "description": "Naturaleza. Día 10-12.",
+  "items": [
+    { "word": "ÁRBOL", "syllables": "ÁR-BOL", "emoji": "🌳", "image_search": "tree green" },
+    { "word": "FLOR", "syllables": "FLOR", "emoji": "🌸", "image_search": "single flower" },
+    { "word": "SOL", "syllables": "SOL", "emoji": "☀️", "image_search": "bright sun" },
+    { "word": "LUNA", "syllables": "LU-NA", "emoji": "🌙", "image_search": "full moon" },
+    { "word": "RÍO", "syllables": "RÍ-O", "emoji": "🏞️", "image_search": "river flowing" },
+    { "word": "MONTAÑA", "syllables": "MON-TA-ÑA", "emoji": "⛰️", "image_search": "mountain landscape" },
+    { "word": "PLAYA", "syllables": "PLA-YA", "emoji": "🏖️", "image_search": "beach sand" },
+    { "word": "MAR", "syllables": "MAR", "emoji": "🌊", "image_search": "ocean waves" },
+    { "word": "NUBE", "syllables": "NU-BE", "emoji": "☁️", "image_search": "white cloud" },
+    { "word": "LLUVIA", "syllables": "LLU-VIA", "emoji": "🌧️", "image_search": "rain falling" },
+    { "word": "VIENTO", "syllables": "VIEN-TO", "emoji": "💨", "image_search": "wind trees" },
+    { "word": "FUEGO", "syllables": "FUE-GO", "emoji": "🔥", "image_search": "fire flame" },
+    { "word": "TIERRA", "syllables": "TIE-RRA", "emoji": "🌍", "image_search": "earth globe" },
+    { "word": "PIEDRA", "syllables": "PIE-DRA", "emoji": "🪨", "image_search": "rock stone" },
+    { "word": "HOJA", "syllables": "HO-JA", "emoji": "🍃", "image_search": "green leaf" },
+    { "word": "PERRO", "syllables": "PE-RRO", "emoji": "🐕", "image_search": "dog friendly" },
+    { "word": "GATO", "syllables": "GA-TO", "emoji": "🐈", "image_search": "cat" },
+    { "word": "PÁJARO", "syllables": "PÁ-JA-RO", "emoji": "🐦", "image_search": "small bird" },
+    { "word": "PEZ", "syllables": "PEZ", "emoji": "🐟", "image_search": "fish swimming" },
+    { "word": "CABALLO", "syllables": "CA-BA-LLO", "emoji": "🐎", "image_search": "horse running" }
+  ]
+}

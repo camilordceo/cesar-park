@@ -1,0 +1,60 @@
+{
+  "set_id": "short_paragraphs_d19",
+  "description": "Párrafos cortos de 50 palabras para lectura en voz alta + 2 preguntas de comprensión. Días 19-26.",
+  "items": [
+    {
+      "id": "para_short_d19",
+      "topic": "neutral",
+      "text": "El parque de la ciudad estaba lleno de gente. Algunos niños jugaban en los columpios mientras los padres conversaban en las bancas. Un señor mayor leía un libro bajo un árbol grande. El sol entraba entre las hojas y hacía dibujos en el suelo. Era una tarde tranquila.",
+      "questions": [
+        { "q": "¿Quiénes jugaban en los columpios?", "expected_keywords": ["niños"] },
+        { "q": "¿Qué hacía el señor mayor?", "expected_keywords": ["leía", "libro"] }
+      ]
+    },
+    {
+      "id": "para_short_d20",
+      "topic": "neutral",
+      "text": "Hoy llovió toda la mañana. Las calles quedaron mojadas y los carros pasaban despacio. La gente caminaba con paraguas y abrigos. Por la tarde el cielo se abrió y salió el sol. Las hojas de los árboles brillaban con las gotas de agua. Olía a tierra mojada.",
+      "questions": [
+        { "q": "¿A qué hora llovió?", "expected_keywords": ["mañana", "toda la mañana"] },
+        { "q": "¿Qué pasó por la tarde?", "expected_keywords": ["sol", "salió el sol", "se abrió"] }
+      ]
+    },
+    {
+      "id": "para_short_d21",
+      "topic": "neutral",
+      "text": "El partido empezó a las tres de la tarde. Los jugadores salieron al campo y la gente aplaudió. El primer gol llegó a los veinte minutos. El equipo local ganó dos a uno. Después del partido, la gente se fue contenta. Fue una buena tarde de fútbol.",
+      "questions": [
+        { "q": "¿A qué hora empezó el partido?", "expected_keywords": ["tres", "tres de la tarde"] },
+        { "q": "¿Quién ganó?", "expected_keywords": ["equipo local", "local"] }
+      ]
+    },
+    {
+      "id": "para_short_d23",
+      "topic": "petroleo",
+      "text": "El campo petrolero estaba activo desde temprano. Las torres de perforación trabajaban día y noche. Los ingenieros revisaban los datos en sus computadoras. Cada pozo producía cientos de barriles al día. El equipo era grande y todos cumplían su parte. La operación funcionaba bien.",
+      "questions": [
+        { "q": "¿Qué se hacía en el campo?", "expected_keywords": ["perforación", "perforaba", "petróleo", "pozos"] },
+        { "q": "¿Cuántos barriles producía cada pozo al día?", "expected_keywords": ["cientos"] }
+      ]
+    },
+    {
+      "id": "para_short_d24",
+      "topic": "tenis",
+      "text": "La final de Wimbledon fue un partido histórico. Nadal y Federer jugaron por horas bajo la lluvia. Cambiaban el control del partido cada set. La gente en el estadio no quería que terminara. Al final, Nadal ganó después de un tiebreak muy largo. Fue un juego para recordar.",
+      "questions": [
+        { "q": "¿Quiénes jugaron la final?", "expected_keywords": ["Nadal", "Federer"] },
+        { "q": "¿Quién ganó?", "expected_keywords": ["Nadal"] }
+      ]
+    },
+    {
+      "id": "para_short_d25",
+      "topic": "fe",
+      "text": "El domingo la iglesia estaba llena. La gente cantaba y rezaba con calma. El padre habló sobre la fe y la familia. La música del coro llenaba el lugar. Después de la misa, los vecinos se saludaban en la entrada. Fue una mañana tranquila y bonita.",
+      "questions": [
+        { "q": "¿Qué día era?", "expected_keywords": ["domingo"] },
+        { "q": "¿De qué habló el padre?", "expected_keywords": ["fe", "familia"] }
+      ]
+    }
+  ]
+}

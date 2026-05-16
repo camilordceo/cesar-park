@@ -1,0 +1,69 @@
+{
+  "day": 10,
+  "block": 1,
+  "phase": "reactivation",
+  "notes": "Foco: ampliar vocabulario, introducir números 1-20. Mantener éxito alto.",
+  "morning_session": {
+    "duration_target_min": 15,
+    "structure": [
+      {
+        "type": "vocal_warmup",
+        "ref": "warmup_aaa_30s",
+        "duration_min": 1.5
+      },
+      {
+        "type": "breathing",
+        "ref": "breath_box_4x4",
+        "duration_min": 2
+      },
+      {
+        "type": "read_word",
+        "set_id": "nature_d10",
+        "count": 10,
+        "duration_min": 7
+      },
+      {
+        "type": "recall_event",
+        "prompt_es": "Cuéntame algo bueno que pasó ayer.",
+        "duration_min": 2
+      },
+      {
+        "type": "session_close",
+        "duration_min": 1
+      }
+    ]
+  },
+  "afternoon_session": {
+    "duration_target_min": 15,
+    "structure": [
+      {
+        "type": "vocal_warmup",
+        "ref": "warmup_pataka",
+        "duration_min": 2
+      },
+      {
+        "type": "name_image",
+        "set_id": "nature_d10",
+        "count": 8,
+        "duration_min": 5
+      },
+      {
+        "type": "write_word",
+        "set_id": "nature_d10",
+        "count": 5,
+        "duration_min": 4
+      },
+      {
+        "type": "math_simple",
+        "set_id": "math_basics_d1",
+        "subset": "sumas_hasta_20_restas_hasta_10",
+        "count": 5,
+        "duration_min": 3
+      },
+      {
+        "type": "session_close",
+        "duration_min": 1
+      }
+    ]
+  }
+}

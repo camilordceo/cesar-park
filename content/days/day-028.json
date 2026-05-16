@@ -1,0 +1,70 @@
+{
+  "day": 28,
+  "block": 2,
+  "phase": "construction",
+  "notes": "Foco: introducción a vocabulario petrolero suave. Conexión con su mundo profesional.",
+  "morning_session": {
+    "duration_target_min": 20,
+    "structure": [
+      {
+        "type": "vocal_warmup",
+        "ref": "warmup_aaa_30s",
+        "duration_min": 2
+      },
+      {
+        "type": "vocab_new",
+        "count": 5,
+        "duration_min": 6,
+        "note": "5 palabras nuevas con definición y ejemplo"
+      },
+      {
+        "type": "read_phrase",
+        "set_id": "petroleum_intro_d23",
+        "count": 5,
+        "duration_min": 5
+      },
+      {
+        "type": "narrate_topic",
+        "prompt_es": "Cuéntame algo de tu trabajo cuando estabas en Schlumberger.",
+        "duration_min": 4,
+        "note": "Memoria positiva profesional, no familiar"
+      },
+      {
+        "type": "session_close",
+        "duration_min": 1
+      }
+    ]
+  },
+  "afternoon_session": {
+    "duration_target_min": 20,
+    "structure": [
+      {
+        "type": "vocal_warmup",
+        "ref": "warmup_pataka",
+        "duration_min": 2
+      },
+      {
+        "type": "describe_image",
+        "count": 4,
+        "duration_min": 7
+      },
+      {
+        "type": "math_word_problem",
+        "set_id": "math_d16",
+        "subset": "problemas_verbales_simples",
+        "count": 5,
+        "duration_min": 6
+      },
+      {
+        "type": "memory_list",
+        "count": 5,
+        "duration_min": 3,
+        "note": "5 palabras a recordar al final"
+      },
+      {
+        "type": "session_close",
+        "duration_min": 1
+      }
+    ]
+  }
+}
